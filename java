@@ -178,27 +178,8 @@ public class Q9_CustomerGrouping {
         sc.close();
     }
 }
-10.SBI Credit Card Eligibility?
-  import java.util.Scanner;
 
-public class Q10_SBICreditCard {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
 
-        int primaryAge = sc.nextInt();
-        int addonAge = sc.nextInt();
-        int employment = sc.nextInt(); // 1=Salaried, 2=Self-employed, 3=Student, 4=Retired
-        int income = sc.nextInt();
-
-        if (primaryAge >= 21 && primaryAge <= 60 && addonAge > 18 && income <= 300000) {
-            System.out.println("Yes. You are eligible for SBI credit cards");
-        } else {
-            System.out.println("No. You are not eligible for SBI credit cards");
-        }
-
-        sc.close();
-    }
-}
 11.Triangle Shape ?
 import java.util.Scanner;
 
@@ -378,25 +359,6 @@ public class Q19_SumDivisible3or5 {
     }
 }
 
-20.Count Digits?
-import java.util.Scanner;
-
-public class Q20_CountDigits {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int num = sc.nextInt();
-
-        int count = 0;
-        if (num == 0) count = 1;
-        while (num != 0) {
-            count++;
-            num /= 10;
-        }
-
-        System.out.println(count);
-        sc.close();
-    }
-}
 
 21.Sum of Digits?
 import java.util.Scanner;
@@ -441,30 +403,6 @@ public class Q22_HarshadNumber {
     }
 }
 
-23.Perfect Number?
-import java.util.Scanner;
-
-public class Q23_PerfectNumber {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int num = sc.nextInt();
-
-        int sum = 0;
-        for (int i = 1; i <= num / 2; i++) {
-            if (num % i == 0) {
-                sum += i;
-            }
-        }
-
-        if (sum == num) {
-            System.out.println("Perfect Number");
-        } else {
-            System.out.println("Not Perfect Number");
-        }
-
-        sc.close();
-    }
-}
 
 24.Prime Number?
 import java.util.Scanner;
@@ -495,24 +433,7 @@ public class Q24_PrimeNumber {
     }
 }
 
-25.Perfect Square?
-import java.util.Scanner;
 
-public class Q25_PerfectSquare {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int num = sc.nextInt();
-
-        int root = (int)Math.sqrt(num);
-        if (root * root == num) {
-            System.out.println("Perfect Square");
-        } else {
-            System.out.println("Not Perfect Square");
-        }
-
-        sc.close();
-    }
-}
 26.Fibonacci Series?
 import java.util.Scanner;
 
